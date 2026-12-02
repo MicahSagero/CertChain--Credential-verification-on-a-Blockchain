@@ -177,10 +177,4 @@ This project intentionally makes several simplifications:
 
 Potential extensions include a multi-node PoA/PBFT network, QR-coded verification links, W3C Verifiable Credentials, a student wallet with selective disclosure, hardware-backed issuer keys, and integration with regulator systems.
 
-## Security and privacy note
 
-Never commit `data/keys.json` or any real institutional private key. The `.gitignore` excludes generated key and chain files. Use test identities only, and treat all demo credentials and keys as disposable.
-
-## License
-
-No license has been specified for this course prototype. Add a license before redistributing it publicly.
