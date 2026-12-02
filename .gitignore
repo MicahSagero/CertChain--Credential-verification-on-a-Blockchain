@@ -1,0 +1,16 @@
+# Runtime-generated demo state and private keys
+data/keys.json
+data/chain.json
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local environments and editor files
+.venv/
+venv/
+.env
+.DS_Store
+.vscode/
+.idea/
