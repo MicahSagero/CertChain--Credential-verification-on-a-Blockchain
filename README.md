@@ -1,10 +1,8 @@
 # CertChain — Blockchain Academic Credential Verification
 
-CertChain is a teaching prototype for the BCT 2403 Distributed Ledgers & Blockchain course. It demonstrates how academic credentials can be issued, verified, and revoked using a small permissioned blockchain implemented from scratch in Python.
+CertChain  demonstrates how academic credentials can be issued, verified, and revoked using a small permissioned blockchain implemented from scratch in Python.
 
 The prototype addresses a practical trust problem: paper certificates and centralized records can be forged, altered, slow to verify, or unavailable when an institution loses its archives. CertChain lets an employer verify a credential in seconds using a public ledger, while keeping the student's personal record off-chain.
-
-> **Important:** This is an educational single-node prototype, not a production credential platform. The limitations and production considerations are documented below.
 
 ## Why use a blockchain?
 
